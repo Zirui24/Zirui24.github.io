@@ -1,1 +1,256 @@
-{"container_type": "Author", "filled": ["basics", "publications", "indices", "counts"], "scholar_id": "s6tTk9wAAAAJ", "source": "AUTHOR_PROFILE_PAGE", "name": "Zirui Liu", "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=s6tTk9wAAAAJ&citpid=2", "affiliation": "University of Michigan", "organization": 4770128543809686866, "interests": ["Machine Control", "Electrical machine design", "System Identification"], "email_domain": "@umich.edu", "homepage": "http://zirui24.github.io/", "citedby": 363, "publications": {"s6tTk9wAAAAJ:9yKSN-GCB0IC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Improved LPTN-Based Online Temperature Prediction of Permanent Magnet Machines By Global Parameter Identification", "pub_year": "2022"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:9yKSN-GCB0IC", "num_citations": 89, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16742372668378018969", "cites_id": ["16742372668378018969"]}, "s6tTk9wAAAAJ:d1gkVwhDpl0C": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Improved small-signal injection-based online multiparameter identification method for IPM machines considering cross-coupling magnetic saturation", "pub_year": "2022"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:d1gkVwhDpl0C", "num_citations": 44, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13766203733593980831", "cites_id": ["13766203733593980831"]}, "s6tTk9wAAAAJ:qjMakFHDy7sC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Online multi-parameter observation of IPM machine with reconstructed nonlinear small-signal model based on dual EKF", "pub_year": "2023"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:qjMakFHDy7sC", "num_citations": 42, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13359392366451133129", "cites_id": ["13359392366451133129"]}, "s6tTk9wAAAAJ:u-x6o8ySG0sC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Comparison of heat transfer characteristics of the hollow-shaft oil cooling system for high-speed permanent magnet synchronous machines", "pub_year": "2022"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:u-x6o8ySG0sC", "num_citations": 41, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11975547215625172989", "cites_id": ["11975547215625172989"]}, "s6tTk9wAAAAJ:ufrVoPGSRksC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Hybrid Thermal Modeling with LPTN-Informed Neural Network for Multi-Node Temperature Estimation in PMSM", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:ufrVoPGSRksC", "num_citations": 40, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9588623429101537148", "cites_id": ["9588623429101537148"]}, "s6tTk9wAAAAJ:YsMSGLbcyi4C": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Analytical approach for position observation error correction in IPMSM sensorless drives using online multiparameter estimation", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:YsMSGLbcyi4C", "num_citations": 23, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2656429040246072462", "cites_id": ["2656429040246072462"]}, "s6tTk9wAAAAJ:Tyk-4Ss8FVUC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "A computationally efficient semi-analytical method for circulating current loss of high speed permanent magnet machines", "pub_year": "2023"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:Tyk-4Ss8FVUC", "num_citations": 17, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16456641134486781087", "cites_id": ["16456641134486781087"]}, "s6tTk9wAAAAJ:Y0pCki6q_DkC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Online multiparameter estimation with position error correction for unified synchronous machine sensorless drives", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:Y0pCki6q_DkC", "num_citations": 10, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=890864253916900819", "cites_id": ["890864253916900819"]}, "s6tTk9wAAAAJ:WF5omc3nYNoC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Dead-Time Compensation Based on Current Phase Estimation for High-Frequency Cascaded Transformer Multilevel Inverter", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:WF5omc3nYNoC", "num_citations": 10, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9914630233262229165", "cites_id": ["9914630233262229165"]}, "s6tTk9wAAAAJ:Zph67rFs4hoC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "A Novel Cascaded Linear-Nonlinear Active Disturbance Rejection Controller Strategy for Sensorless Permanent Magnet Synchronous Motor", "pub_year": "2025"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:Zph67rFs4hoC", "num_citations": 7, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8000061734309736922", "cites_id": ["8000061734309736922"]}, "s6tTk9wAAAAJ:u5HHmVD_uO8C": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "A capacitor voltage sorting algorithm for modular multilevel converters (mmc) under low-frequency carrier modulation", "pub_year": "2019"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:u5HHmVD_uO8C", "num_citations": 7, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2090996293590061263", "cites_id": ["2090996293590061263"]}, "s6tTk9wAAAAJ:0EnyYjriUFMC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Modeling and optimization algorithm of coupling noise for SiC MOSFET active gate driver considering common-source inductance", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:0EnyYjriUFMC", "num_citations": 6, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5846859418227321749", "cites_id": ["5846859418227321749"]}, "s6tTk9wAAAAJ:eQOLeE2rZwMC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "A novel adaptive nonlinear reaching law for DC-link voltage control of DC-biased Vernier reluctance generator", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:eQOLeE2rZwMC", "num_citations": 6, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14661776908769883142", "cites_id": ["14661776908769883142"]}, "s6tTk9wAAAAJ:IjCSPb-OGe4C": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Sensorless control and inductance parameter identification of PMSM based on two-orientation high-fequency square wave injection", "pub_year": "2023"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:IjCSPb-OGe4C", "num_citations": 6, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4131721009753909532", "cites_id": ["4131721009753909532"]}, "s6tTk9wAAAAJ:3fE2CSJIrl8C": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Current prediction-based pulsewidth compensation considering switch parasitic capacitance for high-frequency cascaded transformer multilevel inverters", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:3fE2CSJIrl8C", "num_citations": 5, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3391297718655295681", "cites_id": ["3391297718655295681"]}, "s6tTk9wAAAAJ:MXK_kJrjxJIC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "A Model Reference Adaptive Control Strategy with Inertia Identification for Electric Winch System", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:MXK_kJrjxJIC", "num_citations": 3, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18324394024542021554", "cites_id": ["18324394024542021554"]}, "s6tTk9wAAAAJ:YOwf2qJgpHMC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Improve dynamic voltage build-up control based on power boundary analysis for pm-a reluctance starter/generator in mea", "pub_year": "2025"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:YOwf2qJgpHMC", "num_citations": 2, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16240063229531753276", "cites_id": ["16240063229531753276"]}, "s6tTk9wAAAAJ:kNdYIx-mwKoC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Torque ripple mitigation strategy for bearingless flux-reversal slice motors considering rotor eccentricity", "pub_year": "2025"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:kNdYIx-mwKoC", "num_citations": 2, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=315465536084892944", "cites_id": ["315465536084892944"]}, "s6tTk9wAAAAJ:4TOpqqG69KYC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Transfer Learning for PMSM Multinode Temperature Estimation Using a Shared-Node Thermal Neural Network With Extend-Node Residuals", "pub_year": "2026"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:4TOpqqG69KYC", "num_citations": 1, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9278496276731092759", "cites_id": ["9278496276731092759"]}, "s6tTk9wAAAAJ:ULOm3_A8WrAC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Multi-Parameter Identification of PMSM Servo Systems Under Nonstationary Conditions Based on Dynamic Average Model", "pub_year": "2025"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:ULOm3_A8WrAC", "num_citations": 1, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7685283791723945984", "cites_id": ["7685283791723945984"]}, "s6tTk9wAAAAJ:5nxA0vEk-isC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "A Multifrequency Equivalent Harmonic Modeling Method for Digital Discontinuous PWM", "pub_year": "2024"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:5nxA0vEk-isC", "num_citations": 1, "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4204959546480321515", "cites_id": ["4204959546480321515"]}, "s6tTk9wAAAAJ:M3ejUd6NZC8C": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Multi-Parameter Dynamic Boundary Analysis for Optimal Voltage Build-Up Control in More Electric Aircraft", "pub_year": "2026"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:M3ejUd6NZC8C", "num_citations": 0}, "s6tTk9wAAAAJ:_kc_bZDykSQC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Full State Linear Reconstruction for Voltage Control of Surface-mounted Permanent Magnet Synchronous Generator Systems", "pub_year": "2025"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:_kc_bZDykSQC", "num_citations": 0}, "s6tTk9wAAAAJ:KlAtU1dfN6UC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Amplitude-Frequency Characteristics-Based Parameter Estimation of Cascaded Transformers for High-Frequency Multilevel Inverters", "pub_year": "2025"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:KlAtU1dfN6UC", "num_citations": 0}, "s6tTk9wAAAAJ:8k81kl-MbHgC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Active zero-sequence voltage injection modulation strategy for capacitor current suppression in dual sector PMSM systems", "pub_year": "2025"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:8k81kl-MbHgC", "num_citations": 0}, "s6tTk9wAAAAJ:zYLM7Y9cAGgC": {"container_type": "Publication", "source": "AUTHOR_PUBLICATION_ENTRY", "bib": {"title": "Parameter Identification for DC-biased Vernier Reluctance Motor Considering Harmonic Current and Inverter Nonlinearity", "pub_year": "2023"}, "filled": false, "author_pub_id": "s6tTk9wAAAAJ:zYLM7Y9cAGgC", "num_citations": 0}}, "citedby5y": 360, "hindex": 9, "hindex5y": 9, "i10index": 9, "i10index5y": 9, "cites_per_year": {"2020": 2, "2021": 2, "2022": 3, "2023": 27, "2024": 83, "2025": 124, "2026": 121}, "updated": "2026-09-04 12:35:04.035254"}
+{
+  "scholar_id": "s6tTk9wAAAAJ",
+  "name": "Zirui Liu",
+  "citedby": 428,
+  "citedby5y": 426,
+  "hindex": 10,
+  "hindex5y": 10,
+  "i10index": 10,
+  "i10index5y": 10,
+  "cites_per_year": {
+    "2020": 2,
+    "2021": 2,
+    "2022": 3,
+    "2023": 27,
+    "2024": 85,
+    "2025": 123,
+    "2026": 182
+  },
+  "publications": {
+    "s6tTk9wAAAAJ:9yKSN-GCB0IC": {
+      "author_pub_id": "s6tTk9wAAAAJ:9yKSN-GCB0IC",
+      "bib": {
+        "title": "Improved LPTN-Based Online Temperature Prediction of Permanent Magnet Machines By Global Parameter Identification",
+        "author": "L Cao, X Fan, D Li, W Kong, R Qu, Z Liu",
+        "pub_year": "2022"
+      },
+      "num_citations": 97
+    },
+    "s6tTk9wAAAAJ:ufrVoPGSRksC": {
+      "author_pub_id": "s6tTk9wAAAAJ:ufrVoPGSRksC",
+      "bib": {
+        "title": "Hybrid Thermal Modeling with LPTN-Informed Neural Network for Multi-Node Temperature Estimation in PMSM",
+        "author": "Z Liu, W Kong, X Fan, Z Li, K Peng, R Qu",
+        "pub_year": "2024"
+      },
+      "num_citations": 57
+    },
+    "s6tTk9wAAAAJ:u-x6o8ySG0sC": {
+      "author_pub_id": "s6tTk9wAAAAJ:u-x6o8ySG0sC",
+      "bib": {
+        "title": "Comparison of heat transfer characteristics of the hollow-shaft oil cooling system for high-speed permanent magnet synchronous machines",
+        "author": "R Wang, X Fan, D Li, R Qu, Z Liu, L Li",
+        "pub_year": "2022"
+      },
+      "num_citations": 51
+    },
+    "s6tTk9wAAAAJ:d1gkVwhDpl0C": {
+      "author_pub_id": "s6tTk9wAAAAJ:d1gkVwhDpl0C",
+      "bib": {
+        "title": "Improved small-signal injection-based online multiparameter identification method for IPM machines considering cross-coupling magnetic saturation",
+        "author": "Z Liu, X Fan, W Kong, L Cao, R Qu",
+        "pub_year": "2022"
+      },
+      "num_citations": 50
+    },
+    "s6tTk9wAAAAJ:qjMakFHDy7sC": {
+      "author_pub_id": "s6tTk9wAAAAJ:qjMakFHDy7sC",
+      "bib": {
+        "title": "Online multi-parameter observation of IPM machine with reconstructed nonlinear small-signal model based on dual EKF",
+        "author": "Z Liu, W Kong, X Fan, R Qu",
+        "pub_year": "2023"
+      },
+      "num_citations": 42
+    },
+    "s6tTk9wAAAAJ:YsMSGLbcyi4C": {
+      "author_pub_id": "s6tTk9wAAAAJ:YsMSGLbcyi4C",
+      "bib": {
+        "title": "Analytical approach for position observation error correction in IPMSM sensorless drives using online multiparameter estimation",
+        "author": "Z Liu, B Shen, W Kong, X Fan, K Peng, R Qu",
+        "pub_year": "2024"
+      },
+      "num_citations": 30
+    },
+    "s6tTk9wAAAAJ:Tyk-4Ss8FVUC": {
+      "author_pub_id": "s6tTk9wAAAAJ:Tyk-4Ss8FVUC",
+      "bib": {
+        "title": "A computationally efficient semi-analytical method for circulating current loss of high speed permanent magnet machines",
+        "author": "L Li, X Fan, Z Liu, D Li, T Zou, X Chen, R Qu",
+        "pub_year": "2023"
+      },
+      "num_citations": 21
+    },
+    "s6tTk9wAAAAJ:Y0pCki6q_DkC": {
+      "author_pub_id": "s6tTk9wAAAAJ:Y0pCki6q_DkC",
+      "bib": {
+        "title": "Online multiparameter estimation with position error correction for unified synchronous machine sensorless drives",
+        "author": "Z Liu, W Kong, H Liu, K Peng, F Wang, X Fan, R Qu",
+        "pub_year": "2024"
+      },
+      "num_citations": 15
+    },
+    "s6tTk9wAAAAJ:Zph67rFs4hoC": {
+      "author_pub_id": "s6tTk9wAAAAJ:Zph67rFs4hoC",
+      "bib": {
+        "title": "A Novel Cascaded Linear-Nonlinear Active Disturbance Rejection Controller Strategy for Sensorless Permanent Magnet Synchronous Motor",
+        "author": "L Chen, D Liu, MS Ali, J Zhao, Z Li, Z Liu",
+        "pub_year": "2025"
+      },
+      "num_citations": 10
+    },
+    "s6tTk9wAAAAJ:WF5omc3nYNoC": {
+      "author_pub_id": "s6tTk9wAAAAJ:WF5omc3nYNoC",
+      "bib": {
+        "title": "Dead-Time Compensation Based on Current Phase Estimation for High-Frequency Cascaded Transformer Multilevel Inverter",
+        "author": "H Liu, X Wu, W Kong, G Long, H Lou, Z Liu, D Li",
+        "pub_year": "2024"
+      },
+      "num_citations": 10
+    },
+    "s6tTk9wAAAAJ:0EnyYjriUFMC": {
+      "author_pub_id": "s6tTk9wAAAAJ:0EnyYjriUFMC",
+      "bib": {
+        "title": "Modeling and optimization algorithm of coupling noise for SiC MOSFET active gate driver considering common-source inductance",
+        "author": "H Liu, W Kong, G Long, H Lou, X Wu, D Li, Z Liu, M Dong, Z Zhao, Y Wen",
+        "pub_year": "2024"
+      },
+      "num_citations": 7
+    },
+    "s6tTk9wAAAAJ:eQOLeE2rZwMC": {
+      "author_pub_id": "s6tTk9wAAAAJ:eQOLeE2rZwMC",
+      "bib": {
+        "title": "A novel adaptive nonlinear reaching law for DC-link voltage control of DC-biased Vernier reluctance generator",
+        "author": "Z Li, W Kong, Z Liu, B Shen, R Qu",
+        "pub_year": "2024"
+      },
+      "num_citations": 7
+    },
+    "s6tTk9wAAAAJ:u5HHmVD_uO8C": {
+      "author_pub_id": "s6tTk9wAAAAJ:u5HHmVD_uO8C",
+      "bib": {
+        "title": "A capacitor voltage sorting algorithm for modular multilevel converters (mmc) under low-frequency carrier modulation",
+        "author": "Z Liu, W Yu, H Guo, W Kong, C Gan, R Qu",
+        "pub_year": "2019"
+      },
+      "num_citations": 7
+    },
+    "s6tTk9wAAAAJ:IjCSPb-OGe4C": {
+      "author_pub_id": "s6tTk9wAAAAJ:IjCSPb-OGe4C",
+      "bib": {
+        "title": "Sensorless control and inductance parameter identification of PMSM based on two-orientation high-fequency square wave injection",
+        "author": "H Zheng, J Hao, M Zha, Z Liu, W Kong",
+        "pub_year": "2023"
+      },
+      "num_citations": 6
+    },
+    "s6tTk9wAAAAJ:3fE2CSJIrl8C": {
+      "author_pub_id": "s6tTk9wAAAAJ:3fE2CSJIrl8C",
+      "bib": {
+        "title": "Current prediction-based pulsewidth compensation considering switch parasitic capacitance for high-frequency cascaded transformer multilevel inverters",
+        "author": "H Liu, W Kong, J Tu, Z Liu, X Wu, D Li, Z Wang",
+        "pub_year": "2024"
+      },
+      "num_citations": 5
+    },
+    "s6tTk9wAAAAJ:YOwf2qJgpHMC": {
+      "author_pub_id": "s6tTk9wAAAAJ:YOwf2qJgpHMC",
+      "bib": {
+        "title": "Improve dynamic voltage build-up control based on power boundary analysis for pm-a reluctance starter/generator in mea",
+        "author": "D Liu, W Kong, L Ren, Z Liu, Z Li, H Liu, Z Wang, J Yang",
+        "pub_year": "2025"
+      },
+      "num_citations": 3
+    },
+    "s6tTk9wAAAAJ:MXK_kJrjxJIC": {
+      "author_pub_id": "s6tTk9wAAAAJ:MXK_kJrjxJIC",
+      "bib": {
+        "title": "A Model Reference Adaptive Control Strategy with Inertia Identification for Electric Winch System",
+        "author": "Y Sun, Y Cheng, Z Xiong, S Yang, Z Liu, W Kong",
+        "pub_year": "2024"
+      },
+      "num_citations": 3
+    },
+    "s6tTk9wAAAAJ:kNdYIx-mwKoC": {
+      "author_pub_id": "s6tTk9wAAAAJ:kNdYIx-mwKoC",
+      "bib": {
+        "title": "Torque ripple mitigation strategy for bearingless flux-reversal slice motors considering rotor eccentricity",
+        "author": "J Liu, R Qu, Z Liu, W Kong, D Li",
+        "pub_year": "2025"
+      },
+      "num_citations": 2
+    },
+    "s6tTk9wAAAAJ:5nxA0vEk-isC": {
+      "author_pub_id": "s6tTk9wAAAAJ:5nxA0vEk-isC",
+      "bib": {
+        "title": "A Multifrequency Equivalent Harmonic Modeling Method for Digital Discontinuous PWM",
+        "author": "H Guo, Y Shao, W Kong, Z Liu, L Li, R Qu, M Dong, Z Zhao, Y Wen",
+        "pub_year": "2024"
+      },
+      "num_citations": 2
+    },
+    "s6tTk9wAAAAJ:4TOpqqG69KYC": {
+      "author_pub_id": "s6tTk9wAAAAJ:4TOpqqG69KYC",
+      "bib": {
+        "title": "Transfer Learning for PMSM Multinode Temperature Estimation Using a Shared-Node Thermal Neural Network With Extend-Node Residuals",
+        "author": "K Peng, J Yang, Z Liu, K Wang, J Ge, W Kong",
+        "pub_year": "2026"
+      },
+      "num_citations": 1
+    },
+    "s6tTk9wAAAAJ:ULOm3_A8WrAC": {
+      "author_pub_id": "s6tTk9wAAAAJ:ULOm3_A8WrAC",
+      "bib": {
+        "title": "Multi-Parameter Identification of PMSM Servo Systems Under Nonstationary Conditions Based on Dynamic Average Model",
+        "author": "F Wang, Y Sun, Z Liu, W Kong",
+        "pub_year": "2025"
+      },
+      "num_citations": 1
+    },
+    "s6tTk9wAAAAJ:8k81kl-MbHgC": {
+      "author_pub_id": "s6tTk9wAAAAJ:8k81kl-MbHgC",
+      "bib": {
+        "title": "Active zero-sequence voltage injection modulation strategy for capacitor current suppression in dual sector PMSM systems",
+        "author": "Y Shao, W Kong, Z Liu, H Guo, L Wang, D Li, R Qu",
+        "pub_year": "2025"
+      },
+      "num_citations": 1
+    },
+    "s6tTk9wAAAAJ:M3ejUd6NZC8C": {
+      "author_pub_id": "s6tTk9wAAAAJ:M3ejUd6NZC8C",
+      "bib": {
+        "title": "Multi-Parameter Dynamic Boundary Analysis for Optimal Voltage Build-Up Control in More Electric Aircraft",
+        "author": "D Liu, J Yang, W Kong, Z Liu, Y Huang, L Ren, J Hu",
+        "pub_year": "2026"
+      },
+      "num_citations": 0
+    },
+    "s6tTk9wAAAAJ:_kc_bZDykSQC": {
+      "author_pub_id": "s6tTk9wAAAAJ:_kc_bZDykSQC",
+      "bib": {
+        "title": "Full State Linear Reconstruction for Voltage Control of Surface-mounted Permanent Magnet Synchronous Generator Systems",
+        "author": "K Peng, Z Liu, J Yang, W Kong, Z Wang, R Hu, Y Yao",
+        "pub_year": "2025"
+      },
+      "num_citations": 0
+    },
+    "s6tTk9wAAAAJ:KlAtU1dfN6UC": {
+      "author_pub_id": "s6tTk9wAAAAJ:KlAtU1dfN6UC",
+      "bib": {
+        "title": "Amplitude-Frequency Characteristics-Based Parameter Estimation of Cascaded Transformers for High-Frequency Multilevel Inverters",
+        "author": "H Liu, Z Liu, W Kong, J Tu, X Wu, D Li",
+        "pub_year": "2025"
+      },
+      "num_citations": 0
+    },
+    "s6tTk9wAAAAJ:zYLM7Y9cAGgC": {
+      "author_pub_id": "s6tTk9wAAAAJ:zYLM7Y9cAGgC",
+      "bib": {
+        "title": "Parameter Identification for DC-biased Vernier Reluctance Motor Considering Harmonic Current and Inverter Nonlinearity",
+        "author": "S Yang, W Kong, Z Li, Z Liu",
+        "pub_year": "2023"
+      },
+      "num_citations": 0
+    }
+  },
+  "updated": "2026-12-22T16:38:34+00:00"
+}
