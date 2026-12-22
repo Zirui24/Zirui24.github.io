@@ -7,8 +7,8 @@
 
 # Site Settings
 title                    : "Zirui Liu"
-description              : "Postdoctoral Research Fellow in EE. Focusing on electrical machine control & analysis"
-repository               : "zirui24.github.io"
+description              : "Postdoctoral Research Fellow at the University of Michigan. Electric drives, power electronics and marine energy."
+repository               : "Zirui24/Zirui24.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -22,13 +22,13 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Zirui Liu"
-  avatar           : "images/android-chrome-512x512.png"
+  avatar           : "assets/profile/zirui.jpg"
   bio              : 
   location         : "Ann Arbor, MI, US"
   employer         : 
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=s6tTk9wAAAAJ"
-  email            : "ziruiliu24@gamail.edu"
+  email            : "ziruil@umich.edu"
   researchgate     : "https://www.researchgate.net/profile/Zirui-Liu-15"
   uri              :
   bitbucket        :
@@ -43,9 +43,9 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : # e.g., "linkedin username"
+  linkedin         : "zirui-liu-8a2388183"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : https://orcid.org/my-orcid?orcid=0000-0001-9716-2839"
+  orcid            : "https://orcid.org/0000-0001-9716-2839"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
